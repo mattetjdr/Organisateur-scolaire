@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "date": "03/11",
+    "subclass": "Exam",
+    "name": "Bio"
+  },
+  {
+    "date": "2/12",
+    "subclass": "Exam",
+    "name": "Religion"
+  },
+  {
+    "date": "02/12/2026",
+    "subclass": "Exam",
+    "name": "Religion"
+  },
+  {
+    "date": "3/12/2026",
+    "subclass": "Exam",
+    "name": "Ang"
+  },
+  {
+    "date": "04/12/2026",
+    "subclass": "Exam",
+    "name": "Ndls"
+  }
+]
