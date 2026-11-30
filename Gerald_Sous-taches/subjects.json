@@ -17,5 +17,24 @@
                 "duration": "20 min"
             }
         ]
+    },
+    {
+        "name": "Monsieur Lejeune",
+        "chapter": "Chapter 4",
+        "difficulty": "Medium",
+        "task": [
+            {
+                "task": "Summarize main concepts",
+                "duration": "15 min"
+            },
+            {
+                "task": "Create flashcards for key terms",
+                "duration": "15 min"
+            },
+            {
+                "task": "Answer review questions",
+                "duration": "15 min"
+            }
+        ]
     }
 ]
